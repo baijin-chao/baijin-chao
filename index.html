@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="baijinchao1 的个人项目、文章与创作展示页。">
+    <title>baijinchao1 | Projects & Notes</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="站点导航">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>baijinchao1</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#projects">项目</a>
+        <a href="#writing">文章</a>
+        <a href="#notes">笔记</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow">Personal GitHub Pages</p>
+          <h1 id="hero-title">baijinchao1</h1>
+          <p class="hero-copy">把正在做的项目、写下的文章、学到的东西放在一个清爽的地方，让每一次积累都能被看见。</p>
+          <div class="hero-actions" aria-label="快速入口">
+            <a class="button primary" href="#projects">查看项目</a>
+            <a class="button ghost" href="https://github.com/baijinchao1" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="站点概览">
+          <div>
+            <span class="metric" id="project-count">0</span>
+            <span class="metric-label">Projects</span>
+          </div>
+          <div>
+            <span class="metric" id="article-count">0</span>
+            <span class="metric-label">Articles</span>
+          </div>
+          <div>
+            <span class="metric">2026</span>
+            <span class="metric-label">Building</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="intro band">
+        <div class="section-heading">
+          <p class="eyebrow">Focus</p>
+          <h2>代码、作品与长期记录</h2>
+        </div>
+        <div class="intro-grid">
+          <p>这个页面适合作为 GitHub Pages 个人首页：展示仓库、项目成果、文章索引、学习笔记，也可以继续扩展成作品集或博客入口。</p>
+          <p>内容都集中在 <code>script.js</code> 的数组里，后续新增项目或文章，只需要复制一段数据并修改标题、描述和链接。</p>
+        </div>
+      </section>
+
+      <section class="band" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading inline">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 id="projects-title">项目展示</h2>
+          </div>
+          <div class="filter-group" role="tablist" aria-label="项目筛选">
+            <button class="filter is-active" type="button" data-filter="all">全部</button>
+            <button class="filter" type="button" data-filter="web">Web</button>
+            <button class="filter" type="button" data-filter="tool">工具</button>
+            <button class="filter" type="button" data-filter="learning">学习</button>
+          </div>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+
+      <section class="split band" id="writing" aria-labelledby="writing-title">
+        <div class="section-heading sticky-heading">
+          <p class="eyebrow">Writing</p>
+          <h2 id="writing-title">文章与思考</h2>
+          <p>把解决问题的过程、技术复盘和阶段性想法沉淀下来。</p>
+        </div>
+        <div class="article-list" id="article-list"></div>
+      </section>
+
+      <section class="band notes" id="notes" aria-labelledby="notes-title">
+        <div class="section-heading">
+          <p class="eyebrow">Notebook</p>
+          <h2 id="notes-title">近期笔记</h2>
+        </div>
+        <div class="note-grid">
+          <article>
+            <span class="note-tag">Idea</span>
+            <h3>把页面当成作品索引</h3>
+            <p>每个仓库都可以有一句清楚的说明、一个截图、一条可访问链接，让别人更快理解你做了什么。</p>
+          </article>
+          <article>
+            <span class="note-tag">Build</span>
+            <h3>保持静态优先</h3>
+            <p>个人展示页不一定需要复杂框架。HTML、CSS 和一点 JavaScript 已经足够稳定、快，也方便 GitHub Pages 托管。</p>
+          </article>
+          <article>
+            <span class="note-tag">Next</span>
+            <h3>可以继续扩展</h3>
+            <p>后续可以加入 Markdown 文章列表、项目截图、本地化语言切换、RSS 或自动从 GitHub API 读取仓库。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">欢迎交流项目、文章和想法</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="https://github.com/baijinchao1" rel="noreferrer">访问 GitHub</a>
+          <a class="button ghost dark" href="https://github.com/baijinchao1/baijinchao1" rel="noreferrer">查看仓库</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> baijinchao1</span>
+      <a href="#top">回到顶部</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
