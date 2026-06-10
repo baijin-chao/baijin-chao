@@ -1,4 +1,4 @@
-# baijinchao1 GitHub Pages
+# baijin-chao GitHub Pages
 
 这是一个可直接部署到 GitHub Pages 的个人静态主页，用于展示项目、文章和学习笔记。
 
